@@ -98,7 +98,8 @@ that completes the last of them uses `Closes #42`. The earlier ones use `Refs #4
   `Refs #<issue>`; the archive Pull Request uses `Closes #<issue>`.
 - **Licence header:** every source file starts with the Apache-2.0 header of the
   IndustryFusion Foundation in that file type's comment style; copy it from an
-  existing file of the same type.
+  existing file of the same type. The `License headers`
+  workflow checks it. A file with the notice of another holder keeps that one.
 
 ## Pull Requests come from forks
 
