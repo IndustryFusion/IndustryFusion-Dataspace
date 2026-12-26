@@ -56,8 +56,8 @@ SOFTWARE.
 | [annotated-types](https://pypi.org/project/annotated-types/0.8.0/) | 0.8.0 | python | MIT | [aad13ad6c5](#text-aad13ad6c5) |
 | [anyio](https://pypi.org/project/anyio/4.16.0/) | 4.16.0 | python | MIT | [ce66931411](#text-ce66931411) |
 | [asyncpg](https://pypi.org/project/asyncpg/0.32.0/) | 0.32.0 | python | Apache-2.0 | [896442219b](#text-896442219b) |
-| [boto3](https://pypi.org/project/boto3/1.45.5/) | 1.45.5 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [3a0e86aca6](#text-3a0e86aca6) |
-| [botocore](https://pypi.org/project/botocore/1.45.5/) | 1.45.5 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [7c1bf25c0a](#text-7c1bf25c0a) |
+| [boto3](https://pypi.org/project/boto3/1.45.8/) | 1.45.8 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [3a0e86aca6](#text-3a0e86aca6) |
+| [botocore](https://pypi.org/project/botocore/1.45.8/) | 1.45.8 | python | Apache-2.0 | [59d8f0ba87](#text-59d8f0ba87) [7c1bf25c0a](#text-7c1bf25c0a) |
 | [certifi](https://pypi.org/project/certifi/2026.11.20/) | 2026.11.20 | python | MPL-2.0 | [3a32ae6fd1](#text-3a32ae6fd1) |
 | [cffi](https://pypi.org/project/cffi/2.1.1/) | 2.1.1 | python | MIT-0 | [d797e2afce](#text-d797e2afce) |
 | [click](https://pypi.org/project/click/8.5.1/) | 8.5.1 | python | BSD-3-Clause | [d11efda102](#text-d11efda102) |
@@ -83,7 +83,7 @@ SOFTWARE.
 | [cryptography](https://pypi.org/project/cryptography/51.0.1/) | 51.0.1 | python | Apache-2.0 OR BSD-3-Clause | [c9a79affda](#text-c9a79affda) [a0b9af0d16](#text-a0b9af0d16) [c268cc09d9](#text-c268cc09d9) |
 | [dev.failsafe:failsafe](https://central.sonatype.com/artifact/dev.failsafe/failsafe/3.3.2) | 3.3.2 | java | http://apache.org/licenses/LICENSE-2.0 | none in the package |
 | [dev.failsafe:failsafe-okhttp](https://central.sonatype.com/artifact/dev.failsafe/failsafe-okhttp/3.3.2) | 3.3.2 | java | http://apache.org/licenses/LICENSE-2.0 | none in the package |
-| [fastapi](https://pypi.org/project/fastapi/0.168.4/) | 0.168.4 | python | MIT | [886585583f](#text-886585583f) |
+| [fastapi](https://pypi.org/project/fastapi/0.168.5/) | 0.168.5 | python | MIT | [886585583f](#text-886585583f) |
 | [greenlet](https://pypi.org/project/greenlet/3.5.6/) | 3.5.6 | python | MIT AND PSF-2.0 | [2dba17e116](#text-2dba17e116) [56badbc10e](#text-56badbc10e) |
 | [h11](https://pypi.org/project/h11/0.16.0/) | 0.16.0 | python | MIT | [48986b884c](#text-48986b884c) |
 | [httpcore](https://pypi.org/project/httpcore/1.0.9/) | 1.0.9 | python | BSD-3-Clause | [8cce8ced2e](#text-8cce8ced2e) |
@@ -286,12 +286,12 @@ SOFTWARE.
 | [pydantic-core](https://pypi.org/project/pydantic-core/2.50.5/) | 2.50.5 | python | MIT | [cca3d97cf9](#text-cca3d97cf9) |
 | [pyjwt](https://pypi.org/project/pyjwt/2.15.1/) | 2.15.1 | python | MIT | [f0c53da80b](#text-f0c53da80b) [e92a25a7fa](#text-e92a25a7fa) |
 | [python-dateutil](https://pypi.org/project/python-dateutil/4.0.0/) | 4.0.0 | python | BSD-3-Clause | [774d9c7b57](#text-774d9c7b57) [780b923b29](#text-780b923b29) |
-| [python-dotenv](https://pypi.org/project/python-dotenv/1.2.4/) | 1.2.4 | python | BSD-3-Clause | [d0aa32b5b3](#text-d0aa32b5b3) |
+| [python-dotenv](https://pypi.org/project/python-dotenv/1.2.5/) | 1.2.5 | python | BSD-3-Clause | [d0aa32b5b3](#text-d0aa32b5b3) |
 | [python-multipart](https://pypi.org/project/python-multipart/0.0.37/) | 0.0.37 | python | Apache-2.0 | [0ffddef9e4](#text-0ffddef9e4) |
 | [pyyaml](https://pypi.org/project/pyyaml/6.0.5/) | 6.0.5 | python | MIT | [de97abf30b](#text-de97abf30b) |
 | [react](https://www.npmjs.com/package/react/v/18.3.1) | 18.3.1 | npm | MIT | [4dfc9a33e4](#text-4dfc9a33e4) |
 | [react-dom](https://www.npmjs.com/package/react-dom/v/18.3.1) | 18.3.1 | npm | MIT | [4dfc9a33e4](#text-4dfc9a33e4) |
-| [s3transfer](https://pypi.org/project/s3transfer/0.19.4/) | 0.19.4 | python | Apache License 2.0 | [0ffddef9e4](#text-0ffddef9e4) [882c46a7d7](#text-882c46a7d7) |
+| [s3transfer](https://pypi.org/project/s3transfer/0.19.5/) | 0.19.5 | python | Apache License 2.0 | [0ffddef9e4](#text-0ffddef9e4) [882c46a7d7](#text-882c46a7d7) |
 | [scheduler](https://www.npmjs.com/package/scheduler/v/0.23.2) | 0.23.2 | npm | MIT | [4dfc9a33e4](#text-4dfc9a33e4) |
 | [sqlalchemy](https://pypi.org/project/sqlalchemy/2.1.10/) | 2.1.10 | python | MIT | [7968f8b6ea](#text-7968f8b6ea) [a9cf772751](#text-a9cf772751) |
 | [starlette](https://pypi.org/project/starlette/1.11.2/) | 1.11.2 | python | BSD-3-Clause | [b843d821fd](#text-b843d821fd) |
@@ -602,7 +602,7 @@ Copyright (C) 2016-present the asyncpg authors and contributors.
 
 ### Text 3a0e86aca6
 
-Of boto3 1.45.5
+Of boto3 1.45.8
 
 ~~~text
 boto3
@@ -611,7 +611,7 @@ Copyright 2013-2017 Amazon.com, Inc. or its affiliates. All Rights Reserved.
 
 ### Text 59d8f0ba87
 
-Of boto3 1.45.5, botocore 1.45.5, org.eclipse.edc:accesstokendata-store-sql 0.9.0, org.eclipse.edc:api-core 0.9.0, org.eclipse.edc:api-observability 0.9.0, org.eclipse.edc:asset-api 0.9.0, org.eclipse.edc:asset-index-sql 0.9.0, org.eclipse.edc:asset-spi 0.9.0, org.eclipse.edc:auth-spi 0.9.0, org.eclipse.edc:auth-tokenbased 0.9.0, org.eclipse.edc:boot 0.9.0, org.eclipse.edc:boot-lib 0.9.0, org.eclipse.edc:boot-spi 0.9.0, org.eclipse.edc:catalog-api 0.9.0, org.eclipse.edc:catalog-spi 0.9.0, org.eclipse.edc:configuration-filesystem 0.9.0, org.eclipse.edc:connector-core 0.9.0, org.eclipse.edc:contract-agreement-api 0.9.0, org.eclipse.edc:contract-definition-api 0.9.0, org.eclipse.edc:contract-definition-store-sql 0.9.0, org.eclipse.edc:contract-negotiation-api 0.9.0, org.eclipse.edc:contract-negotiation-store-sql 0.9.0, org.eclipse.edc:contract-spi 0.9.0, org.eclipse.edc:control-api-configuration 0.9.0, org.eclipse.edc:control-plane-aggregate-services 0.9.0, org.eclipse.edc:control-plane-api 0.9.0, org.eclipse.edc:control-plane-api-client 0.9.0, org.eclipse.edc:control-plane-api-client-spi 0.9.0, org.eclipse.edc:control-plane-catalog 0.9.0, org.eclipse.edc:control-plane-contract 0.9.0, org.eclipse.edc:control-plane-core 0.9.0, org.eclipse.edc:control-plane-policies-lib 0.9.0, org.eclipse.edc:control-plane-spi 0.9.0, org.eclipse.edc:control-plane-sql 0.9.0, org.eclipse.edc:control-plane-transfer 0.9.0, org.eclipse.edc:control-plane-transform 0.9.0, org.eclipse.edc:core-spi 0.9.0, org.eclipse.edc:data-address-http-data-spi 0.9.0, org.eclipse.edc:data-plane-core 0.9.0, org.eclipse.edc:data-plane-http 0.9.0, org.eclipse.edc:data-plane-http-spi 0.9.0, org.eclipse.edc:data-plane-instance-store-sql 0.9.0, org.eclipse.edc:data-plane-selector-core 0.9.0, org.eclipse.edc:data-plane-selector-spi 0.9.0, org.eclipse.edc:data-plane-self-registration 0.9.0, org.eclipse.edc:data-plane-signaling-api 0.9.0, org.eclipse.edc:data-plane-signaling-client 0.9.0, org.eclipse.edc:data-plane-signaling-transform 0.9.0, org.eclipse.edc:data-plane-spi 0.9.0, org.eclipse.edc:data-plane-store-sql 0.9.0, org.eclipse.edc:data-plane-util 0.9.0, org.eclipse.edc:dsp 0.9.0, org.eclipse.edc:dsp-catalog 0.9.0, org.eclipse.edc:dsp-catalog-http-api 0.9.0, org.eclipse.edc:dsp-catalog-http-dispatcher 0.9.0, org.eclipse.edc:dsp-catalog-transform 0.9.0, org.eclipse.edc:dsp-http-api-configuration 0.9.0, org.eclipse.edc:dsp-http-core 0.9.0, org.eclipse.edc:dsp-http-spi 0.9.0, org.eclipse.edc:dsp-negotiation 0.9.0, org.eclipse.edc:dsp-negotiation-http-api 0.9.0, org.eclipse.edc:dsp-negotiation-http-dispatcher 0.9.0, org.eclipse.edc:dsp-negotiation-transform 0.9.0, org.eclipse.edc:dsp-spi 0.9.0, org.eclipse.edc:dsp-transfer-process 0.9.0, org.eclipse.edc:dsp-transfer-process-http-api 0.9.0, org.eclipse.edc:dsp-transfer-process-http-dispatcher 0.9.0, org.eclipse.edc:dsp-transfer-process-transform 0.9.0, org.eclipse.edc:dsp-version-http-api 0.9.0, org.eclipse.edc:http 0.9.0, org.eclipse.edc:http-lib 0.9.0, org.eclipse.edc:http-spi 0.9.0, org.eclipse.edc:jersey-core 0.9.0, org.eclipse.edc:jersey-providers-lib 0.9.0, org.eclipse.edc:jetty-core 0.9.0, org.eclipse.edc:json-ld 0.9.0, org.eclipse.edc:json-ld-lib 0.9.0, org.eclipse.edc:json-ld-spi 0.9.0, org.eclipse.edc:json-lib 0.9.0, org.eclipse.edc:keys-lib 0.9.0, org.eclipse.edc:keys-spi 0.9.0, org.eclipse.edc:management-api 0.9.0, org.eclipse.edc:management-api-configuration 0.9.0, org.eclipse.edc:management-api-lib 0.9.0, org.eclipse.edc:policy-definition-api 0.9.0, org.eclipse.edc:policy-definition-store-sql 0.9.0, org.eclipse.edc:policy-engine-lib 0.9.0, org.eclipse.edc:policy-engine-spi 0.9.0, org.eclipse.edc:policy-evaluator-lib 0.9.0, org.eclipse.edc:policy-model 0.9.0, org.eclipse.edc:policy-spi 0.9.0, org.eclipse.edc:query-lib 0.9.0, org.eclipse.edc:runtime-metamodel 0.9.0, org.eclipse.edc:secrets-spi 0.9.0, org.eclipse.edc:sql-bootstrapper 0.9.0, org.eclipse.edc:sql-core 0.9.0, org.eclipse.edc:sql-lease 0.9.0, org.eclipse.edc:sql-pool-apache-commons 0.9.0, org.eclipse.edc:state-machine-lib 0.9.0, org.eclipse.edc:store-lib 0.9.0, org.eclipse.edc:token-spi 0.9.0, org.eclipse.edc:transaction-datasource-spi 0.9.0, org.eclipse.edc:transaction-local 0.9.0, org.eclipse.edc:transaction-spi 0.9.0, org.eclipse.edc:transfer-data-plane-signaling 0.9.0, org.eclipse.edc:transfer-data-plane-spi 0.9.0, org.eclipse.edc:transfer-process-api 0.9.0, org.eclipse.edc:transfer-process-store-sql 0.9.0, org.eclipse.edc:transfer-spi 0.9.0, org.eclipse.edc:transform-lib 0.9.0, org.eclipse.edc:transform-spi 0.9.0, org.eclipse.edc:util-lib 0.9.0, org.eclipse.edc:validator-lib 0.9.0, org.eclipse.edc:validator-spi 0.9.0, org.eclipse.edc:web-spi 0.9.0
+Of boto3 1.45.8, botocore 1.45.8, org.eclipse.edc:accesstokendata-store-sql 0.9.0, org.eclipse.edc:api-core 0.9.0, org.eclipse.edc:api-observability 0.9.0, org.eclipse.edc:asset-api 0.9.0, org.eclipse.edc:asset-index-sql 0.9.0, org.eclipse.edc:asset-spi 0.9.0, org.eclipse.edc:auth-spi 0.9.0, org.eclipse.edc:auth-tokenbased 0.9.0, org.eclipse.edc:boot 0.9.0, org.eclipse.edc:boot-lib 0.9.0, org.eclipse.edc:boot-spi 0.9.0, org.eclipse.edc:catalog-api 0.9.0, org.eclipse.edc:catalog-spi 0.9.0, org.eclipse.edc:configuration-filesystem 0.9.0, org.eclipse.edc:connector-core 0.9.0, org.eclipse.edc:contract-agreement-api 0.9.0, org.eclipse.edc:contract-definition-api 0.9.0, org.eclipse.edc:contract-definition-store-sql 0.9.0, org.eclipse.edc:contract-negotiation-api 0.9.0, org.eclipse.edc:contract-negotiation-store-sql 0.9.0, org.eclipse.edc:contract-spi 0.9.0, org.eclipse.edc:control-api-configuration 0.9.0, org.eclipse.edc:control-plane-aggregate-services 0.9.0, org.eclipse.edc:control-plane-api 0.9.0, org.eclipse.edc:control-plane-api-client 0.9.0, org.eclipse.edc:control-plane-api-client-spi 0.9.0, org.eclipse.edc:control-plane-catalog 0.9.0, org.eclipse.edc:control-plane-contract 0.9.0, org.eclipse.edc:control-plane-core 0.9.0, org.eclipse.edc:control-plane-policies-lib 0.9.0, org.eclipse.edc:control-plane-spi 0.9.0, org.eclipse.edc:control-plane-sql 0.9.0, org.eclipse.edc:control-plane-transfer 0.9.0, org.eclipse.edc:control-plane-transform 0.9.0, org.eclipse.edc:core-spi 0.9.0, org.eclipse.edc:data-address-http-data-spi 0.9.0, org.eclipse.edc:data-plane-core 0.9.0, org.eclipse.edc:data-plane-http 0.9.0, org.eclipse.edc:data-plane-http-spi 0.9.0, org.eclipse.edc:data-plane-instance-store-sql 0.9.0, org.eclipse.edc:data-plane-selector-core 0.9.0, org.eclipse.edc:data-plane-selector-spi 0.9.0, org.eclipse.edc:data-plane-self-registration 0.9.0, org.eclipse.edc:data-plane-signaling-api 0.9.0, org.eclipse.edc:data-plane-signaling-client 0.9.0, org.eclipse.edc:data-plane-signaling-transform 0.9.0, org.eclipse.edc:data-plane-spi 0.9.0, org.eclipse.edc:data-plane-store-sql 0.9.0, org.eclipse.edc:data-plane-util 0.9.0, org.eclipse.edc:dsp 0.9.0, org.eclipse.edc:dsp-catalog 0.9.0, org.eclipse.edc:dsp-catalog-http-api 0.9.0, org.eclipse.edc:dsp-catalog-http-dispatcher 0.9.0, org.eclipse.edc:dsp-catalog-transform 0.9.0, org.eclipse.edc:dsp-http-api-configuration 0.9.0, org.eclipse.edc:dsp-http-core 0.9.0, org.eclipse.edc:dsp-http-spi 0.9.0, org.eclipse.edc:dsp-negotiation 0.9.0, org.eclipse.edc:dsp-negotiation-http-api 0.9.0, org.eclipse.edc:dsp-negotiation-http-dispatcher 0.9.0, org.eclipse.edc:dsp-negotiation-transform 0.9.0, org.eclipse.edc:dsp-spi 0.9.0, org.eclipse.edc:dsp-transfer-process 0.9.0, org.eclipse.edc:dsp-transfer-process-http-api 0.9.0, org.eclipse.edc:dsp-transfer-process-http-dispatcher 0.9.0, org.eclipse.edc:dsp-transfer-process-transform 0.9.0, org.eclipse.edc:dsp-version-http-api 0.9.0, org.eclipse.edc:http 0.9.0, org.eclipse.edc:http-lib 0.9.0, org.eclipse.edc:http-spi 0.9.0, org.eclipse.edc:jersey-core 0.9.0, org.eclipse.edc:jersey-providers-lib 0.9.0, org.eclipse.edc:jetty-core 0.9.0, org.eclipse.edc:json-ld 0.9.0, org.eclipse.edc:json-ld-lib 0.9.0, org.eclipse.edc:json-ld-spi 0.9.0, org.eclipse.edc:json-lib 0.9.0, org.eclipse.edc:keys-lib 0.9.0, org.eclipse.edc:keys-spi 0.9.0, org.eclipse.edc:management-api 0.9.0, org.eclipse.edc:management-api-configuration 0.9.0, org.eclipse.edc:management-api-lib 0.9.0, org.eclipse.edc:policy-definition-api 0.9.0, org.eclipse.edc:policy-definition-store-sql 0.9.0, org.eclipse.edc:policy-engine-lib 0.9.0, org.eclipse.edc:policy-engine-spi 0.9.0, org.eclipse.edc:policy-evaluator-lib 0.9.0, org.eclipse.edc:policy-model 0.9.0, org.eclipse.edc:policy-spi 0.9.0, org.eclipse.edc:query-lib 0.9.0, org.eclipse.edc:runtime-metamodel 0.9.0, org.eclipse.edc:secrets-spi 0.9.0, org.eclipse.edc:sql-bootstrapper 0.9.0, org.eclipse.edc:sql-core 0.9.0, org.eclipse.edc:sql-lease 0.9.0, org.eclipse.edc:sql-pool-apache-commons 0.9.0, org.eclipse.edc:state-machine-lib 0.9.0, org.eclipse.edc:store-lib 0.9.0, org.eclipse.edc:token-spi 0.9.0, org.eclipse.edc:transaction-datasource-spi 0.9.0, org.eclipse.edc:transaction-local 0.9.0, org.eclipse.edc:transaction-spi 0.9.0, org.eclipse.edc:transfer-data-plane-signaling 0.9.0, org.eclipse.edc:transfer-data-plane-spi 0.9.0, org.eclipse.edc:transfer-process-api 0.9.0, org.eclipse.edc:transfer-process-store-sql 0.9.0, org.eclipse.edc:transfer-spi 0.9.0, org.eclipse.edc:transform-lib 0.9.0, org.eclipse.edc:transform-spi 0.9.0, org.eclipse.edc:util-lib 0.9.0, org.eclipse.edc:validator-lib 0.9.0, org.eclipse.edc:validator-spi 0.9.0, org.eclipse.edc:web-spi 0.9.0
 
 ~~~text
                                  Apache License
@@ -794,7 +794,7 @@ Of boto3 1.45.5, botocore 1.45.5, org.eclipse.edc:accesstokendata-store-sql 0.9.
 
 ### Text 7c1bf25c0a
 
-Of botocore 1.45.5
+Of botocore 1.45.8
 
 ~~~text
 Botocore
@@ -951,7 +951,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### Text 0ffddef9e4
 
-Of com.fasterxml.jackson.core:jackson-annotations 2.17.2, com.fasterxml.jackson.core:jackson-core 2.17.2, com.fasterxml.jackson.core:jackson-databind 2.17.2, jakarta.inject:jakarta.inject-api 2.0.1, opentelemetry-api 1.46.2, org.apache.commons:commons-lang3 3.14.0, python-multipart 0.0.37, s3transfer 0.19.4, tzdata 2026.6
+Of com.fasterxml.jackson.core:jackson-annotations 2.17.2, com.fasterxml.jackson.core:jackson-core 2.17.2, com.fasterxml.jackson.core:jackson-databind 2.17.2, jakarta.inject:jakarta.inject-api 2.0.1, opentelemetry-api 1.46.2, org.apache.commons:commons-lang3 3.14.0, python-multipart 0.0.37, s3transfer 0.19.5, tzdata 2026.6
 
 ~~~text
                                  Apache License
@@ -1742,7 +1742,7 @@ under the terms of *both* these licenses.
 
 ### Text 886585583f
 
-Of fastapi 0.168.4
+Of fastapi 0.168.5
 
 ~~~text
 The MIT License (MIT)
@@ -6632,7 +6632,7 @@ The above BSD License Applies to all code, even that also covered by Apache 2.0.
 
 ### Text d0aa32b5b3
 
-Of python-dotenv 1.2.4
+Of python-dotenv 1.2.5
 
 ~~~text
 Copyright (c) 2014, Saurabh Kumar (python-dotenv), 2013, Ted Tieken (django-dotenv-rw), 2013, Jacob Kaplan-Moss (django-dotenv)
@@ -6721,7 +6721,7 @@ SOFTWARE.
 
 ### Text 882c46a7d7
 
-Of s3transfer 0.19.4
+Of s3transfer 0.19.5
 
 ~~~text
 s3transfer
